@@ -1,0 +1,34 @@
+.mainDiv {
+    width: 100vw;
+    height: 100vh;
+        background-color: rgba(188, 139, 153, 0.76);
+
+}
+
+.formDiv {
+    /* background-color: rgba(188, 139, 153, 0.76); */
+    justify-items: center;
+    width: 100vw;
+    height:90vh;
+}
+
+.stepDiv {
+    display: flex;
+    flex-direction: row;
+    padding: 2rem;
+    text-align: center;
+}
+
+button {
+    /* margin-top: 50px; */
+    background-color: rgba(188, 139, 153);
+    margin-left: 10px;
+    margin-right: 10px;
+}
+label, span{
+display: flex;
+justify-content: end;
+}
+input, select{
+width: 200px;
+}

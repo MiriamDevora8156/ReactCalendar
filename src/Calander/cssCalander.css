@@ -1,0 +1,506 @@
+/* Existing styles - DO NOT CHANGE */
+.basicCalander {
+  direction: rtl;
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  height: 100vh;
+  justify-content: center;
+  height: 100%;
+}
+
+#Mh3 {
+  width: 100%;
+  font-size: 50px;
+}
+
+.h1NAME {
+  font-size: 70px;
+}
+
+h4 {
+  width: 100%;
+  margin: 5px;
+}
+
+.mounth {
+  display: flex;
+  flex-wrap: wrap;
+  width: 80%;
+  height: 150%;
+  justify-content: center;
+  border: 3px solid rgb(8, 32, 59);
+  margin: 20px;
+}
+
+.dayOfWeek {
+  display: flex;
+  width: 100%;
+  font-size: 20px;
+  font-weight: bold;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.dName {
+  width: 10%;
+}
+
+.daysInMounth {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.day {
+  border: 2px solid rgb(8, 32, 59);
+  width: 10%;
+  height: 80px;
+  margin: 2px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 10px;
+}
+
+.dayEvent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.dayEvent p {
+  margin: 0;
+  font-size: 80%;
+}
+
+.emptyDay {
+  width: 14%;
+}
+
+.h4Days {
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  font-size: 15px;
+}
+
+.EventName {
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+  font-size: 10px;
+  padding: 0px;
+}
+
+.h4Events {
+  margin: 0;
+  width: 100%;
+}
+
+.eventDiv {
+  display: flex;
+  justify-content: center;
+}
+
+.eventTextDiv {
+  margin-top: 10px;
+}
+
+
+/* MODERN DESIGN */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.basicCalander {
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  max-width: 1400px;
+  transition: all 0.3s ease;
+}
+
+.mounth {
+  background-color: #f8fafc;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 20px;
+}
+
+.mounth:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+#Mh3 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  /* הדגשה של כותרת החודש */
+  color: #4a4e69;
+  text-align: center;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #e0e4eb;
+  padding-bottom: 15px;
+}
+
+/* Day Names (new single-tag design) */
+.dayOfWeek {
+  font-size: 1.1rem;
+  color: #8892b0;
+  border-bottom: 2px solid #eef2f5;
+  padding-bottom: 12px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.dName-wrapper {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.dName {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  background-color: #90caf9;
+  /* צבע ברירת מחדל */
+  color: #fff;
+  align-items: center;
+}
+
+.daysInMounth {
+  gap: 8px;
+}
+
+.day {
+  height: auto; /* מאפשר ליום להתארך לפי התוכן */
+  border: 1px solid #eef2f5;
+  border-radius: 12px;
+  margin: 4px;
+  padding: 10px;
+  background-color: #ffffff;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  font-size: 0.95rem;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: calc(100% / 7 - 4px);
+  /* שינוי ה-width כדי שיתאים ל-gap */
+  max-width: 11.5%;
+  /* מונע מהתא להפוך קטנה מדי */
+}
+
+.day:hover {
+  background-color: #f7f9fb;
+  transform: scale(1.03);
+}
+
+.h4Days {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: inherit;
+  margin-bottom: 8px;
+}
+
+.dayEvent {
+  margin-top: 8px;
+  width: 100%;
+}
+
+.EventName {
+  /* font-size:  clamp(0.75rem, 100%, 1.3rem); */
+  font-weight: bold;
+  background-color: #90caf9;
+  /* צבע ברירת מחדל */
+  color: inherit;
+  /* שונה ל-inherit כדי לאפשר שינוי צבע */
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-top: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  /* transition: all 0.2s ease; */
+  display: block;
+  font-size: 100%;
+}
+
+.EventName:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+h5 {
+  margin: 0px;
+}
+
+/* Modern Form Card Styling */
+.form-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  margin: 50px auto;
+  max-width: 500px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-card h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2em;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+}
+
+.form-card button, .form-card select {
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  font-size: 1.1em;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.form-card button {
+  background-color: #4a5158;
+  color: white;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-card button:hover {
+  background-color: #4f5c69;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.form-card select {
+  background-color: #f9f9f9;
+}
+
+.form-card select:focus {
+  outline: none;
+  border-color: #4e5258;
+  box-shadow: 0 0 5px rgba(102, 109, 116, 0.5);
+}
+
+.styled-input {
+    width: 200px;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    direction: rtl;
+    text-align: right;
+    font-family: Arial, sans-serif;
+}
+
+/* עיצוב לעוטף הלחצנים והסלקטים */
+.top-fixed-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* ממקם את כל הפריטים במרכז */
+align-items: center;
+  gap: 10px; /* מוסיף רווח בין האלמנטים */
+ padding: 10px;
+}
+
+.btn-primary {
+  /* margin: 5px; */
+/* display: flex;  */
+  place-items: center;
+  border-radius: 0.75em;
+  padding: 0.75rem 1.5rem;
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  font-size: 1rem;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease-in-out;
+  
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1), 0 0 0 1px #3a3d40,
+    0 0 0 2px rgba(0, 0, 0, 0.1), 0 4px 10px -2px rgba(0, 0, 0, 0.2);
+
+  background-image: radial-gradient(
+      227.71% 180.23% at 90.64% 130.38%,
+      rgb(77, 91, 106) 0%,
+      rgb(248, 249, 250) 100%
+    ),
+    radial-gradient(
+      207.84% 121.69% at -5.69% 111.39%,
+      rgb(17, 20, 23) 0%,
+      rgb(55, 59, 63) 100%
+    ),
+    linear-gradient(
+      206deg,
+      rgba(123, 134, 151, 0.2) 0%,
+      rgba(25, 27, 30, 0.2) 100%
+    ),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+.btn-primary:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1), 0 0 0 1px #3a3d40,
+    0 0 0 2px rgba(0, 0, 0, 0.1), 0 2px 5px -2px rgba(0, 0, 0, 0.2);
+  transition: all 0.25s ease-in-out;
+}
+
+.color-input-style {
+    width: 200px; /* זהה לרוחב ה-form-control */
+    padding: 5px; /* פנימי קטן יותר עבור מראה אסתטי יותר */
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    height: 36px; /* גובה קבוע כדי שיתאים לשאר האלמנטים */
+    box-sizing: border-box; /* כלול padding ו-border ברוחב הכולל */
+}
+
+/* MONTH COLOR SCHEMES - WITH MATCHING TEXT COLORS */
+.mounth-red {
+  background-color: #ffebee;
+}
+
+.mounth-red .dName,
+.mounth-red .EventName {
+  background-color: #ef9a9a;
+}
+
+.mounth-pinck {
+  background-color: #fce4ec;
+}
+
+.mounth-pinck .dName,
+.mounth-pinck .EventName {
+  background-color: #f48fb1;
+}
+
+.mounth-orange {
+  background-color: #fff3e0;
+}
+
+.mounth-orange .dName,
+.mounth-orange .EventName {
+  background-color: #ffcc80;
+}
+
+.mounth-yellow {
+  background-color: #fffde7;
+}
+
+.mounth-yellow .dName,
+.mounth-yellow .EventName {
+  background-color: #edf050;
+}
+
+.mounth-green {
+  background-color: #e8f5e9;
+}
+
+.mounth-green .dName,
+.mounth-green .EventName {
+  background-color: #a5d6a7;
+}
+
+.mounth-durkGrin {
+  background-color: #e0f2f1;
+}
+
+.mounth-durkGrin .dName,
+.mounth-durkGrin .EventName {
+  background-color: #80cbc4;
+}
+
+.mounth-blue {
+  background-color: #e3f2fd;
+}
+
+.mounth-blue .dName,
+.mounth-blue .EventName {
+  background-color: #90caf9;
+}
+
+.mounth-turciz {
+  background-color: #e0f7fa;
+}
+
+.mounth-turciz .dName,
+.mounth-turciz .EventName {
+  background-color: #80deea;
+}
+
+.mounth-durkBlue {
+  background-color: #e8eaf6;
+}
+
+.mounth-durkBlue .dName,
+.mounth-durkBlue .EventName {
+  background-color: #7986cb;
+}
+
+.mounth-purple {
+  background-color: #f3e5f5;
+}
+
+.mounth-purple .dName,
+.mounth-purple .EventName {
+  background-color: #ce93d8;
+}
+
+.mounth-broun {
+  background-color: #efebe9;
+}
+
+.mounth-broun .dName,
+.mounth-broun .EventName {
+  background-color: #bcaaa4;
+}
+
+.mounth-gray {
+  background-color: #f5f5f5;
+}
+
+.mounth-gray .dName,
+.mounth-gray .EventName {
+  background-color: #bdbdbd;
+}
